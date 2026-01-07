@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Первый курс по компьютерной сборке</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="./images/logo.png" type="image/png">
+    <link rel="stylesheet" href="./../css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="fullscreen-bg"></div>
+        
+        <header>
+            <div class="logo"></div>
+            
+            <nav class="desktop-nav">
+                <a href="#main">Главная</a>
+                <a href="#courses">Курсы</a>
+                <a href="#program">Расписание</a>
+                <a href="#teachers">Преподаватели</a>
+                <a href="#newsletter">Рассылка</a>
+                <a href="#newsletter">Контакты</a>
+            </nav>
+            
+            <button class="login-btn">Зайти в кабинет</button>
+            
+            <button class="burger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <div class="mobile-menu">
+            <button class="close-menu-btn">×</button>
+            <nav class="mobile-nav">
+                <a href="#main">Главная</a>
+                <a href="#courses">Курсы</a>
+                <a href="#program">Расписание</a>
+                <a href="#teachers">Преподаватели</a>
+                <a href="#newsletter">Рассылка</a>
+                <a href="#newsletter">Контакты</a>
+            </nav>
+        </div>
+
+        <main id="main">
+            <div class="title-block">
+                <div class="title-line1">Первый курс</div>
+                <div class="title-line2">по компьютерной сборке</div>
+            </div>
+        
+            <div class="timer-container">
+                <div class="timer-block days">
+                    <div class="timer-value">18</div>
+                    <div class="timer-label">дней</div>
+                </div>
+                <div class="timer-block hours">
+                    <div class="timer-value">18</div>
+                    <div class="timer-label">часов</div>
+                </div>
+                <div class="timer-block minutes">
+                    <div class="timer-value">18</div>
+                    <div class="timer-label">минут</div>
+                </div>
+                <div class="timer-block seconds">
+                    <div class="timer-value">18</div>
+                    <div class="timer-label">секунд</div>
+                </div>
+            </div>
+        </main>
+        
+        <section class="stats-section">
+            <div class="stats-container">
+                <button class="order-btn">Заказать курс</button>
+                
+                <div class="stats-info">
+                    <div class="stats-item">
+                        <span class="stats-label">Учеников всего:</span>
+                        <span class="stats-value">200</span>
+                    </div>
+                    <div class="stats-item">
+                        <span class="stats-label">Успешно закончили курс:</span>
+                        <span class="stats-value">190</span>
+                    </div>
+                </div>
+                
+                <div class="earnings-bar">
+                    <div class="earnings-info">
+                        <span class="earnings-label">Заработано учениками:</span>
+                        <span class="earnings-amount">400 000₽</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="progress-labels">
+                        <span class="progress-min">0</span>
+                        <span class="progress-max">1 000 000₽</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-after-bg">
+            <section class="grid-bg-section" id="courses">
+                <div class="content-section">
+                    <div class="image-block">
+                        <div class="image-border"></div>
+                    </div>
+                    <div class="text-block">
+                        <h2 class="section-title">Чем мы занимаемся?</h2>
+                        <p class="section-description">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget neque, dignissim et feugiat elit augue in suspendisse egestas. Dictum vestibulum mi et sed nunc, orci fermentum vestibulum, morbi. Et neque, adipiscing sapien sem senectus praesent aenean consequat. Aenean facilisi turpis aliquet fringilla. Nunc sem felis sed interdum feugiat mattis elit, sollicitudin. Quam pharetra rhoncus risus, cursus id elementum aliquet. Nullam turpis arcu malesuada arcu interdum placerat nisi, lobortis. 
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="fast-start-section grid-bg-section">
+                <div class="fast-start-container">
+                    <div class="fast-start-header">
+                        <div class="fast-start-icon"></div>
+                        <h2 class="fast-start-title">Быстрый старт</h2>
+                    </div>
+                    <p class="fast-start-subtitle">Больше 90% учеников прошли полный курс и смогли собрать свой первый компьютер</p>
+                    
+                    <div class="progress-section">
+                        <!-- Десктопная версия прогресс-баров -->
+                        <div class="progress-percentages">
+                            <div class="percentage-item">100%</div>
+                            <div class="percentage-item">75%</div>
+                            <div class="percentage-item">50%</div>
+                            <div class="percentage-item">Итог</div>
+                        </div>
+                        
+                        <div class="progress-bars">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar bar-1"></div>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar bar-2"></div>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar bar-3"></div>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar bar-4"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-descriptions">
+                            <div class="description-item">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            </div>
+                            <div class="description-item">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            </div>
+                            <div class="description-item">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            </div>
+                            <div class="description-item">
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Мобильная версия прогресс-баров -->
+                    <div class="mobile-fast-start">
+                        <div class="mobile-progress-item">
+                            <div class="mobile-percentage">100%</div>
+                            <p class="mobile-progress-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            <div class="mobile-progress-bar" style="height: 80px;"></div>
+                        </div>
+                        
+                        <div class="mobile-progress-item">
+                            <div class="mobile-percentage">75%</div>
+                            <p class="mobile-progress-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            <div class="mobile-progress-bar" style="height: 60px;"></div>
+                        </div>
+                        
+                        <div class="mobile-progress-item">
+                            <div class="mobile-percentage">50%</div>
+                            <p class="mobile-progress-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            <div class="mobile-progress-bar" style="height: 30px;"></div>
+                        </div>
+                        
+                        <div class="mobile-progress-item">
+                            <div class="mobile-percentage">Итог</div>
+                            <p class="mobile-progress-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor.</p>
+                            <div class="mobile-progress-bar" style="height: 10px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <section class="profession-section">
+            <h2 class="profession-title">Получите профессию прямо сейчас</h2>
+            
+            <div class="profession-items">
+                <div class="profession-item">
+                    <div class="profession-icon pc-icon"></div>
+                    <h3 class="profession-subtitle">Только практические<br>навыки в работе</h3>
+                    <p class="profession-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor. Velit, volutpat egestas fringilla mi porttitor tempus. Placerat dui.</p>
+                </div>
+                
+                <div class="profession-item">
+                    <div class="profession-icon flash-icon"></div>
+                    <h3 class="profession-subtitle">Работа на самом<br>современном оборудовании</h3>
+                    <p class="profession-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor. Velit, volutpat egestas fringilla mi porttitor tempus. Placerat dui.</p>
+                </div>
+                
+                <div class="profession-item">
+                    <div class="profession-icon cable-icon"></div>
+                    <h3 class="profession-subtitle">Сертификация<br>по окончании обучения</h3>
+                    <p class="profession-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Netus eget velit quisque accumsan amet tortor. Velit, volutpat egestas fringilla mi porttitor tempus. Placerat dui.</p>
+                </div>
+            </div>
+        </section>
+        <section class="partners-section grid-bg-section">
+            <div class="partners-header">
+                <div class="partners-icon"></div>
+                <h2 class="partners-title">Партнеры - топовые бренды</h2>
+            </div>
+            
+            <div class="partners-grid">
+                <div class="grid-line horizontal-line"></div>
+                <div class="grid-line vertical-line v1"></div>
+                <div class="grid-line vertical-line v2"></div>
+                <div class="grid-line vertical-line v3"></div>
+                
+                <div class="partner-logo logo-1"></div>
+                <div class="partner-logo logo-2"></div>
+                <div class="partner-logo logo-3"></div>
+                <div class="partner-logo logo-4"></div>
+                <div class="partner-logo logo-5"></div>
+                <div class="partner-logo logo-6"></div>
+                <div class="partner-logo logo-7"></div>
+                <div class="partner-logo logo-8"></div>
+            </div>
+        </section>
+        <section class="program-section" id="program">
+            <div class="program-icon"></div>
+            <h2 class="program-title">Программа обучения</h2>
+            <p class="program-subtitle">Больше 90% учеников прошли полный курс и смогли собрать свой первый компьютер</p>
+            
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="week-item left">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №1</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item right">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №2</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item left">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №3</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item right">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №4</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item left">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №5</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item right">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №6</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+                
+                <div class="week-item left">
+                    <div class="week-content">
+                        <span class="week-number">Неделя №7</span>
+                        <p class="week-description">Красивая часть курса, которая помогает в успехе</p>
+                    </div>
+                    <div class="week-marker"></div>
+                </div>
+            </div>
+        </section>
+        <section class="teachers-section grid-bg-section" id="teachers">
+            <div class="teachers-container">
+                <div class="teachers-icon"></div>
+                <h2 class="teachers-title">Ваши преподаватели</h2>
+                
+                <div class="teachers-grid">
+                    <div class="teacher-card">
+                        <div class="teacher-avatar teacher-avatar-1"></div>
+                        <h3 class="teacher-name">Дмитрий Иванов</h3>
+                        <p class="teacher-specialty">Специалист по видеокартам</p>
+                        <button class="teacher-bio-btn">Биография</button>
+                    </div>
+                    
+                    <div class="teacher-card">
+                        <div class="teacher-avatar teacher-avatar-2"></div>
+                        <h3 class="teacher-name">Дмитрий Иванов</h3>
+                        <p class="teacher-specialty">Специалист по видеокартам</p>
+                        <button class="teacher-bio-btn">Биография</button>
+                    </div>
+                    
+                    <div class="teacher-card">
+                        <div class="teacher-avatar teacher-avatar-3"></div>
+                        <h3 class="teacher-name">Дмитрий Иванов</h3>
+                        <p class="teacher-specialty">Специалист по видеокартам</p>
+                        <button class="teacher-bio-btn">Биография</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="newsletter-section grid-bg-section" id="newsletter">
+            <div class="newsletter-container">
+                <h2 class="newsletter-title">Статьи каждую неделю</h2>
+                <p class="newsletter-subtitle">Больше 90% учеников прошли полный курс и смогли собрать свой первый компьютер</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="E-mail" class="newsletter-input">
+                    <button type="submit" class="newsletter-btn">Подписаться</button>
+                </form>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link vk">
+                        <div class="social-icon"></div>
+                    </a>
+                    <a href="#" class="social-link youtube">
+                        <div class="social-icon"></div>
+                    </a>
+                    <a href="#" class="social-link facebook">
+                        <div class="social-icon"></div>
+                    </a>
+                    <a href="#" class="social-link instagram">
+                        <div class="social-icon"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>    
+    <script src="../js/js.js"></script>
+</body>
+</html>
